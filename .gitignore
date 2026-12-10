@@ -1,0 +1,16 @@
+# secrets – never commit
+*.secret
+credentials*
+*.env
+.env
+*.pfx
+*.pem
+
+# exports that may contain real user data
+*.csv
+!scripts/sample-*.csv
+
+# OS junk
+Thumbs.db
+.DS_Store
+desktop.ini
