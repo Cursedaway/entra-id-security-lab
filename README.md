@@ -10,8 +10,8 @@ Hands-on lab securing a Microsoft Entra ID tenant and a Windows endpoint, and mo
  Microsoft Entra ID (tenant)                 Home lab (VMware Workstation)
  ┌──────────────────────────┐   Graph API   ┌──────────────────────────────┐
  │ Users, groups, roles     │ ────────────▶ │ Ubuntu 24.04 – Wazuh manager │
- │ PIM, Conditional Access  │  audit/sign-in│  custom rules, dashboards    │
- │ Audit + sign-in logs     │     logs      └──────────────▲───────────────┘
+ │ Security Defaults (MFA)  │  audit logs   │  custom rules, dashboards    │
+ │ Audit logs               │               └──────────────▲───────────────┘
  └──────────────────────────┘                              │ agent
                                                ┌───────────┴──────────────┐
                                                │ Windows endpoint         │
@@ -24,8 +24,8 @@ Hands-on lab securing a Microsoft Entra ID tenant and a Windows endpoint, and mo
 | Area | What I did | Doc |
 |---|---|---|
 | Identity baseline | Users with departments, security groups, break-glass account | [01](docs/01-identity-baseline.md) |
-| Privileged access (PAM) | Least-privilege roles, PIM eligible assignment | [01](docs/01-identity-baseline.md) |
-| MFA / Conditional Access | MFA policy, break-glass exclusion, report-only testing | [01](docs/01-identity-baseline.md) |
+| Privileged access | Least-privilege roles, dedicated cloud admin (PIM design for P2) | [01](docs/01-identity-baseline.md) |
+| MFA | Security Defaults (Conditional Access design for P1/P2) | [01](docs/01-identity-baseline.md) |
 | Log collection | Entra ID logs → Wazuh via Microsoft Graph | 02 – coming |
 | Detections & triage | Custom Wazuh rules, simulated attacks, triage write-ups | 03 – coming |
 | Endpoint & vulnerabilities | CIS benchmark (SCA), vulnerability detection, hardening | 04 – coming |
@@ -34,11 +34,11 @@ Hands-on lab securing a Microsoft Entra ID tenant and a Windows endpoint, and mo
 
 ## Tools
 
-Microsoft Entra ID (P2 trial) · Privileged Identity Management · Conditional Access · Wazuh 4.x · Ubuntu 24.04 · Windows · VMware Workstation · PowerShell / Microsoft Graph
+Microsoft Entra ID (Free) · Security Defaults · Wazuh 4.x · Ubuntu 24.04 · Windows · VMware Workstation · PowerShell / Microsoft Graph
 
 ## Progress
 
-- [ ] Day 1 – Identity baseline
+- [x] Day 1 – Identity baseline
 - [ ] Day 2 – Entra ID logs in Wazuh
 - [ ] Day 3 – Detections + triage
 - [ ] Day 4 – Endpoint, vulnerabilities, access-review script
