@@ -1,0 +1,19 @@
+<!--
+  Wazuh manager: collect Microsoft Entra ID audit logs via Microsoft Graph.
+  Paste inside <ossec_config> in /var/ossec/etc/ossec.conf.
+  Credentials live in auth_path (chmod 600) and are never committed.
+-->
+<wodle name="azure-logs">
+  <disabled>no</disabled>
+  <run_on_start>yes</run_on_start>
+  <interval>5m</interval>
+  <graph>
+    <auth_path>/var/ossec/wodles/credentials/graph_credentials</auth_path>
+    <tenantdomain>YOUR-TENANT.onmicrosoft.com</tenantdomain>
+    <request>
+      <tag>microsoft-entra_id</tag>
+      <query>auditLogs/directoryaudits</query>
+      <time_offset>2d</time_offset>
+    </request>
+  </graph>
+</wodle>

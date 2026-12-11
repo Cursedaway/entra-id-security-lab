@@ -26,7 +26,7 @@ Hands-on lab securing a Microsoft Entra ID tenant and a Windows endpoint, and mo
 | Identity baseline | Users with departments, security groups, break-glass account | [01](docs/01-identity-baseline.md) |
 | Privileged access | Least-privilege roles, dedicated cloud admin (PIM design for P2) | [01](docs/01-identity-baseline.md) |
 | MFA | Security Defaults (Conditional Access design for P1/P2) | [01](docs/01-identity-baseline.md) |
-| Log collection | Entra ID logs → Wazuh via Microsoft Graph | 02 – coming |
+| Log collection | Entra ID audit logs → Wazuh via Microsoft Graph (least-privilege app) | [02](docs/02-logs-to-wazuh.md) |
 | Detections & triage | Custom Wazuh rules, simulated attacks, triage write-ups | 03 – coming |
 | Endpoint & vulnerabilities | CIS benchmark (SCA), vulnerability detection, hardening | 04 – coming |
 | Automation | PowerShell access-review export | 04 – coming |
@@ -39,7 +39,7 @@ Microsoft Entra ID (Free) · Security Defaults · Wazuh 4.x · Ubuntu 24.04 · W
 ## Progress
 
 - [x] Day 1 – Identity baseline
-- [ ] Day 2 – Entra ID logs in Wazuh
+- [x] Day 2 – Entra ID logs in Wazuh
 - [ ] Day 3 – Detections + triage
 - [ ] Day 4 – Endpoint, vulnerabilities, access-review script
 - [ ] Day 5 – NIS2 mapping, lessons learned
